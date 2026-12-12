@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first admissible n is 4. The guards exclude 0, 2, and every odd n.",
+      "clause": "statement-en",
+      "conclusion": "The witnesses p and q must both be prime and satisfy n = p + q.",
+      "definitions": "Even n expresses evenness, and Nat.Prime expresses primality under the modern convention.",
+      "dependencies": "The frozen file imports Mathlib for its natural-number notation, order, parity, addition, and primality.",
+      "hypotheses": "The two premises are exactly 2 < n and Even n.",
+      "nonvacuity": "At n = 4 both premises hold, and p = q = 2 gives a representation.",
+      "quantifiers": "The universal quantifier binds n. For each admissible n, the existential quantifiers allow p and q to depend on n.",
+      "scope_and_credit": "The statement covers the full modern binary conjecture in Weisstein’s opening paragraph. Euler's reply records the historical attribution to Goldbach.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first eligible input, 4, is represented by 2 + 2. Distinctness would exclude that case.",
+      "clause": "assumptions-en",
+      "conclusion": "The conjunction requires both witnesses to be prime and their sum to equal n. It permits witnesses with the same value.",
+      "definitions": "The type ℕ is the natural numbers. Nat.Prime classifies p and q using modern primality.",
+      "dependencies": "The witness types, addition, and Nat.Prime come from Lean and the Mathlib import.",
+      "hypotheses": "The statement supplies the size and parity restrictions on n. The assumptions section permits equal witnesses.",
+      "nonvacuity": "The witnesses are actual natural primes. Examples include 4 = 2 + 2 and 6 = 3 + 3.",
+      "quantifiers": "The outer binder ranges over natural n. The two natural witnesses p and q are independently bound under the premises.",
+      "scope_and_credit": "The scope and allowance of repeated primes agree with the modern formulation and the pinned Formal Conjectures declaration.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "4 是最小的允许输入，0、2 及所有奇数均被前提排除。",
+      "clause": "statement-zh",
+      "conclusion": "存在两个素数 p、q，且 n = p + q。",
+      "definitions": "Even n 表达偶性，Nat.Prime 采用现代素数定义。",
+      "dependencies": "冻结目标用 Mathlib 导入自然数运算、序、偶性和素数定义。",
+      "hypotheses": "「大于 2 的偶数」对应 2 < n 和 Even n 两个前提。",
+      "nonvacuity": "n = 4 满足两个前提，取 p = q = 2 可满足结论。",
+      "quantifiers": "「对每个」对应全称量化 n。「都存在」对应在各个符合条件的 n 下分别选取 p 和 q。",
+      "scope_and_credit": "中文题面覆盖魏斯坦首段的现代二素数猜想。历史归属以欧拉回信对哥德巴赫的记载为据。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "允许重复使最小输入 4 可以取两个 2。",
+      "clause": "assumptions-zh",
+      "conclusion": "两个自然数各自满足素数谓词，且它们的和等于 n。",
+      "definitions": "ℕ 对应「自然数」，Nat.Prime 对应「素数」。",
+      "dependencies": "Lean 与 Mathlib 提供自然数、加法和 Nat.Prime。",
+      "hypotheses": "n 仍须满足题面的偶性和严格下界。两个见证可以相等。",
+      "nonvacuity": "4 = 2 + 2 和 6 = 3 + 3 都给出了允许相同素数的实例。",
+      "quantifiers": "n 在自然数上全称量化，p 和 q 是每个合格 n 所对应的自然数见证。",
+      "scope_and_credit": "中文假设与现代二素数陈述及固定版本 Formal Conjectures 声明一致。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "237743df0d203d24b3177fab1827b6472201eced22db9c30fa084890b62caae9",
+  "repository": "lean4human/L4H-20261212-163409-DA96-StrongGoldbachConjecture",
+  "reviewer_operation": "site-review-HkVucYk7_ezizxXMHDPkNh7FQ6E1MUyzjT0u7E3u36E",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The complete modern binary assertion appears in Weisstein’s opening paragraph. Its positive even integers at least four coincide with the natural n satisfying 2 < n and Even n. Its two primes correspond to the two natural witnesses with both Nat.Prime predicates and n = p + q. Equality of witnesses is permitted in both presentations and is needed at n = 4. Both frozen languages express the entire assertion. The primary correspondence establishes historical credit, and the pinned Formal Conjectures declaration confirms the same scope and direction.",
+  "source_digest": "ed51ffed78df43bd88ed30024cb4136bbe0068a4f07b9213acb706050d416556",
+  "target_id": "proposition"
+}

@@ -24,6 +24,30 @@
           "value": "Lean 命题明确覆盖所有大于二的偶数，并允许素数重复。Lean 证明或经验证的偶数反例都可以回答这一猜想。"
         }
       },
+      "review": {
+        "boundary_cases": "0 and 2 are below the allowed range. The least allowed value is 4, represented by 2 + 2. Parity excludes odd inputs.",
+        "correspondence": {
+          "conclusion": "For each admissible n there exist primes p and q such that n = p + q. The primes may be equal.",
+          "correspondence": "The English and Chinese statements specify the same universal and existential quantifiers. The natural-number witnesses and both primality predicates are explicit in the frozen Lean target.",
+          "definitions": "The manuscript uses natural numbers and modern primes. Lean uses ℕ, Even, and Nat.Prime.",
+          "hypotheses": "An input n is even and strictly greater than 2. For an even integer this is exactly n ≥ 4.",
+          "reviewer": "site-review-HkVucYk7_ezizxXMHDPkNh7FQ6E1MUyzjT0u7E3u36E",
+          "scope": "The target covers the modern strong Goldbach conjecture across its full range.",
+          "source_statement": "Weisstein’s MathWorld opening paragraph states that every positive even integer at least four is a sum of two primes. Euler’s June 30, 1742 reply, Letter XLIV, printed page 135, records the historical binary assertion and credits Goldbach."
+        },
+        "dependencies": "The target imports Mathlib and uses standard natural-number arithmetic, order, parity, and primality. Formal Conjectures supplies a reference for the statement.",
+        "domains": "The even integers greater than two are positive, so their natural-number representation preserves the full range. Modern prime summands are positive natural numbers.",
+        "evidence": {
+          "audit_sha256": "e359ef3b9b7f52bc17d992f4df26a678cce3e0b4390c883011a536cd5afe2825",
+          "owner_pull_request": 1,
+          "proposal_sha256": "237743df0d203d24b3177fab1827b6472201eced22db9c30fa084890b62caae9"
+        },
+        "nonvacuity": "The premises hold for 4 and for every greater even natural number. The example 4 = 2 + 2 satisfies the premises and conclusion and illustrates the allowed repeated witness.",
+        "preparer": "site-publication-958cc79dc31742fd9f5f82264296f95b7cca9d04",
+        "reviewer": "site-review-HkVucYk7_ezizxXMHDPkNh7FQ6E1MUyzjT0u7E3u36E",
+        "source_sha256": "ed51ffed78df43bd88ed30024cb4136bbe0068a4f07b9213acb706050d416556",
+        "target_digest": "ad3d5904e125c1498b9db035d7be9b6a5764c63ca6302aa8cc0e16e30ab8bb62"
+      },
       "source": {
         "authors": [
           "Christian Goldbach"
@@ -34,7 +58,7 @@
         "revision": "958cc79dc31742fd9f5f82264296f95b7cca9d04",
         "sha256": "ed51ffed78df43bd88ed30024cb4136bbe0068a4f07b9213acb706050d416556"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ad3d5904e125c1498b9db035d7be9b6a5764c63ca6302aa8cc0e16e30ab8bb62"
     }
   }
