@@ -1,3 +1,19 @@
+# Strong Goldbach Conjecture
+
+## Original statement
+
+For every even integer $n>2$, there exist primes $p$ and $q$ such that $n=p+q$.
+
+## Source or original work
+
+Christian Goldbach, as recorded in Leonhard Euler’s letter of June 30, 1742, Letter XLIV, page 135 in the Fuss edition. For the modern statement see Eric W. Weisstein’s Goldbach Conjecture, opening paragraph.
+
+## Definitions and assumptions
+
+The variables $n,p,q$ lie in $\mathbb{N}$. The primes $p$ and $q$ may be equal.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
