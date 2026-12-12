@@ -12,6 +12,32 @@ Christian Goldbach, as recorded in Leonhard Euler’s letter of June 30, 1742, L
 
 The variables $n,p,q$ lie in $\mathbb{N}$. The primes $p$ and $q$ may be equal.
 
+## Source attribution
+
+Authors: Christian Goldbach
+
+Location: Leonhard Euler to Christian Goldbach, June 30, 1742, Letter XLIV, printed page 135 in Paul Heinrich Fuss’s 1843 edition, volume I. The modern range is stated in the opening paragraph of Eric W. Weisstein’s Goldbach Conjecture.
+
+Euler records the binary assertion as something Goldbach had previously communicated to him. Weisstein gives the modern formulation with the current convention for primes. The Formal Conjectures Authors recorded the same modern proposition in Lean.
+
+Previous manuscript commit: `558b700c2f2037d66627ccd491ac238824488da3`
+
+## 中文题名
+
+强哥德巴赫猜想
+
+## 中文题面
+
+对每个大于 2 的偶数 $n$，都存在素数 $p$ 和 $q$，使得 $n=p+q$。
+
+## 中文假设
+
+变量 $n,p,q$ 均属 $\mathbb{N}$。素数 $p$ 和 $q$ 可以相同。
+
+## 中文来源说明
+
+克里斯蒂安·哥德巴赫提出，莱昂哈德·欧拉在 1742 年 6 月 30 日的回信中记载。见富斯编本第 XLIV 封信，印刷页 135。现代命题见埃里克·魏斯坦《哥德巴赫猜想》首段。
+
 [Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
 
 # Lean4Human Proof Workspace
